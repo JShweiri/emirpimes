@@ -124,5 +124,4 @@ It follows that $r^2-4h=(a-b)^2$. But for both candidates the left side is 6 mod
 
 ---
 
-[Related project · A 2,026-digit strobogrammatic emirp](https://github.com/JShweiri/strobogrammatic-emirp)
-
+[Related project · A 10,127-digit strobogrammatic emirp](https://github.com/JShweiri/strobogrammatic-emirp)
